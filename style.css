@@ -1,0 +1,80 @@
+/* ===== BODY STYLING ===== */
+body {
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* ===== HEADING STYLING ===== */
+h1 {
+    text-align: center;
+    color: #333333;
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+
+/* ===== FORM STYLING ===== */
+form {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    width: 300px;
+}
+
+/* ===== LABEL STYLING ===== */
+label {
+    display: block;
+    margin-bottom: 5px;
+    color: #555555;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+/* ===== INPUT STYLING ===== */
+input[type="text"],
+input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-size: 14px;
+    transition: border 0.3s ease;
+}
+
+/* ===== INPUT FOCUS EFFECT ===== */
+input[type="text"]:focus,
+input[type="password"]:focus {
+    border-color: #4CAF50;
+    outline: none;
+    box-shadow: 0px 0px 5px rgba(76, 175, 80, 0.5);
+}
+
+/* ===== BUTTON STYLING ===== */
+button[type="submit"] {
+    width: 100%;
+    padding: 10px;
+    background-color: #4CAF50;
+    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+/* ===== BUTTON HOVER EFFECT ===== */
+button[type="submit"]:hover {
+    background-color: #45a049;
+}
+
+/* ===== BUTTON ACTIVE EFFECT ===== */
+button[type="submit"]:active {
+    background-color: #3d8b40;
+}
